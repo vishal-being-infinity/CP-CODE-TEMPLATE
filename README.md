@@ -1,6 +1,6 @@
 # Java Competitive Programming Template
 
-A modular Java template containing commonly used algorithms, data structures, and helper utilities for faster implementation during coding contests.
+Java template containing commonly used algorithms, data structures, and helper functions for faster implementation during coding contests.
 
 ---
 
